@@ -1,0 +1,126 @@
+{
+  "ABIRoot": {
+    "kind": "Root",
+    "name": "MobWithPangleAdapter",
+    "printedName": "MobWithPangleAdapter",
+    "children": [
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "MobWithPangleAdapter",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "OSLog",
+        "printedName": "OSLog",
+        "declKind": "Import",
+        "moduleName": "MobWithPangleAdapter"
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "MobWithPangleAdapter"
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "MobWithPangleAdapter",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "MobWithADSDKFramework",
+        "printedName": "MobWithADSDKFramework",
+        "declKind": "Import",
+        "moduleName": "MobWithPangleAdapter"
+      },
+      {
+        "kind": "Import",
+        "name": "PAGAdSDK",
+        "printedName": "PAGAdSDK",
+        "declKind": "Import",
+        "moduleName": "MobWithPangleAdapter"
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "MobWithPangleAdapter",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      }
+    ],
+    "json_format_version": 8
+  },
+  "ConstValues": [
+    {
+      "filePath": "\/Users\/enliplemacbook\/Desktop\/MobMixer\/iOS Split\/MobWithPangleAdapter\/MobWithPangleAdapter\/DHLogger.swift",
+      "kind": "StringLiteral",
+      "offset": 238,
+      "length": 2,
+      "value": "\"\""
+    },
+    {
+      "filePath": "\/Users\/enliplemacbook\/Desktop\/MobMixer\/iOS Split\/MobWithPangleAdapter\/MobWithPangleAdapter\/DHLogger.swift",
+      "kind": "StringLiteral",
+      "offset": 394,
+      "length": 22,
+      "value": "\"MobWithPangleAdapter\""
+    },
+    {
+      "filePath": "\/Users\/enliplemacbook\/Desktop\/MobMixer\/iOS Split\/MobWithPangleAdapter\/MobWithPangleAdapter\/DHLogger.swift",
+      "kind": "StringLiteral",
+      "offset": 767,
+      "length": 22,
+      "value": "\"MobWithPangleAdapter\""
+    },
+    {
+      "filePath": "\/Users\/enliplemacbook\/Desktop\/MobMixer\/iOS Split\/MobWithPangleAdapter\/MobWithPangleAdapter\/DHLogger.swift",
+      "kind": "StringLiteral",
+      "offset": 1033,
+      "length": 21,
+      "value": "\"yyyy-MM-dd HH:mm:ss\""
+    },
+    {
+      "filePath": "\/Users\/enliplemacbook\/Desktop\/MobMixer\/iOS Split\/MobWithPangleAdapter\/MobWithPangleAdapter\/MobWithPangleAdapter.swift",
+      "kind": "BooleanLiteral",
+      "offset": 306,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/enliplemacbook\/Desktop\/MobMixer\/iOS Split\/MobWithPangleAdapter\/MobWithPangleAdapter\/MobWithPangleAdapter.swift",
+      "kind": "BooleanLiteral",
+      "offset": 344,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/enliplemacbook\/Desktop\/MobMixer\/iOS Split\/MobWithPangleAdapter\/MobWithPangleAdapter\/MobWithPangleAdapter.swift",
+      "kind": "BooleanLiteral",
+      "offset": 387,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/enliplemacbook\/Desktop\/MobMixer\/iOS Split\/MobWithPangleAdapter\/MobWithPangleAdapter\/MobWithPangleAdapter.swift",
+      "kind": "Array",
+      "offset": 589,
+      "length": 2,
+      "value": "[]"
+    }
+  ]
+}
