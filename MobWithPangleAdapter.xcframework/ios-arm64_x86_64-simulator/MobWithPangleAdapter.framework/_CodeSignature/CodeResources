@@ -14,11 +14,11 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		LJkwItcn+MhkR0KwZMp4uIb6ZTw=
+		eoFnDxUoAebAuszFxKvoAlhI+Eo=
 		</data>
 		<key>Modules/MobWithPangleAdapter.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		KaC+mltGybwFC59XeB6k1WVjBKE=
+		OTPZHBkj351woJQ7vJpnz+TV4bY=
 		</data>
 		<key>Modules/MobWithPangleAdapter.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -34,11 +34,11 @@
 		</data>
 		<key>Modules/MobWithPangleAdapter.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		XH/afITg0sty+7GboY51Uzhx0fQ=
+		0T59V1aoTZ2Am3GMOrsg3wJjBbU=
 		</data>
 		<key>Modules/MobWithPangleAdapter.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		KaC+mltGybwFC59XeB6k1WVjBKE=
+		OTPZHBkj351woJQ7vJpnz+TV4bY=
 		</data>
 		<key>Modules/MobWithPangleAdapter.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -54,7 +54,7 @@
 		</data>
 		<key>Modules/MobWithPangleAdapter.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		ENBP/Y9WRhxHeT9kr8vlqi9fKYw=
+		f79x4K0LguT2cy923eJWL2BxxnU=
 		</data>
 		<key>PAGAdSDK.bundle/400001562.json</key>
 		<data>
@@ -153,7 +153,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			nqidfpX2TwplsggPygwWgmUzuJ34QuTJ3FQoMxrd/7Q=
+			i5VBfZ3OZQrn/XiEh2/UV7NFDfQ0LinVH67CoKYAgRU=
 			</data>
 		</dict>
 		<key>Modules/MobWithPangleAdapter.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
@@ -181,14 +181,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			oRIXMG4eZK0fIrEL8UVihX7Wn0fdNOgl8FSI7GR6oZQ=
+			lmkQp7Js2fSerlN4SzhYTuzKxSN5P7ecCwriGGrMmog=
 			</data>
 		</dict>
 		<key>Modules/MobWithPangleAdapter.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			nqidfpX2TwplsggPygwWgmUzuJ34QuTJ3FQoMxrd/7Q=
+			i5VBfZ3OZQrn/XiEh2/UV7NFDfQ0LinVH67CoKYAgRU=
 			</data>
 		</dict>
 		<key>Modules/MobWithPangleAdapter.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
@@ -216,7 +216,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			N+pnrTWhWFbg1nVCZFteCXpASY9AVs5jQOZQsJ7oF20=
+			z1upVHq9QCV4+R5dDwp2+qTNN2Cz6Hr+OYcvLuSVTYY=
 			</data>
 		</dict>
 		<key>PAGAdSDK.bundle/400001562.json</key>
